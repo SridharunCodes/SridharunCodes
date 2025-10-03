@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm Sridharun! 👋
 
-<!--
-**SridharunCodes/SridharunCodes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Java Full-Stack Developer ☕
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Professional Focus
+
+- 🎯 **Primary Goal:** Building high-performance, maintainable web applications using the Java ecosystem.
+- 💡 **Currently Developing:** Actively mastering **Java**, focusing on core concepts and **SQL** for database interaction.
+- 🌱 **Eager to Learn:** Excited to dive into Spring Boot and modern frontend frameworks like React or Angular to complete the full-stack picture.
+- 🤝 **Open to:** Collaborative projects to practice and strengthen my core programming skills.
+
+---
+
+## 🛠️ Core Technical Skills
+
+| Category | Skills & Languages |
+| :--- | :--- |
+| **Backend & Logic** | **Java** (Primary), SQL |
+| **Frontend** | HTML5, CSS3, JavaScript (JS) |
+| **Databases** | MySQL |
+| **Tools & Version Control** | Git, VS Code |
+
+---
+
+## 📈 My Activity
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=SridharunCodes&show_icons=true&theme=dark" alt="Sridharun's GitHub Stats" />
+</div>
+
+---
+
+## 📫 Let's Connect
+
+- **LinkedIn:** [Your Name on LinkedIn]([Your LinkedIn Profile URL])
+- **GitHub:** Follow my learning progress and activity right here!
