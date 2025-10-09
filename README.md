@@ -20,7 +20,7 @@
 | **Backend & Logic** | **Java** (Primary), SQL |
 | **Frontend** | HTML5, CSS3, JavaScript (JS) |
 | **Databases** | MySQL |
-| **Tools & Version Control** | Git, VS Code |
+| **Tools & Version Control** | Git, VS Code,Eclipse |
 
 ---
 
