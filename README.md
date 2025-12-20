@@ -17,7 +17,7 @@
 
 | Category | Skills & Languages |
 | :--- | :--- |
-| **Backend & Logic** | **Java** (Primary), SQL |
+| **Backend & Logic** | **Java** (Primary) |
 | **Frontend** | HTML5, CSS3, JavaScript (JS) |
 | **Databases** | MySQL |
 | **Tools & Version Control** | Git, VS Code,Eclipse |
